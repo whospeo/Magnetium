@@ -1,7 +1,8 @@
 # 🧲 Magnetium
 
 ![Minecraft Version](https://img.shields.io/badge/Minecraft-1.21.11%2B-brightgreen)
-![Mod Loader](https://img.shields.io/badge/Loader-Fabric-blue)
+![Mod Loader](https://img.shields.io/badge/Loader-Fabric-blue?logo=fabric)
+![Mod Loader](https://img.shields.io/badge/Loader-NeoForge-orange)
 ![License](https://img.shields.io/badge/License-MIT-yellow)
 
 Magnetium is a lightweight and highly configurable Minecraft mod that adds magnets to automatically pull dropped items towards the player within a specified range.
