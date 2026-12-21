@@ -1,5 +1,7 @@
 package com.whospeo.magnetium;
 
+import com.whospeo.magnetium.creativemodetab.ModCreativeModeTabs;
+import com.whospeo.magnetium.item.ModItems;
 import org.slf4j.Logger;
 
 import com.mojang.logging.LogUtils;
@@ -45,6 +47,10 @@ public class Magnetium {
     public Magnetium(IEventBus modEventBus, ModContainer modContainer) {
         // Register the commonSetup method for modloading
         modEventBus.addListener(this::commonSetup);
+
+        ModCreativeModeTabs.register(modEventBus);
+
+        ModItems.ITEMS.register(modEventBus);
 
         // Register ourselves for server and other game events we are interested in.
         // Note that this is necessary if and only if we want *this* class (Magnetium) to respond directly to events.

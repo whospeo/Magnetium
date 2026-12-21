@@ -1,13 +1,11 @@
 {
-  "itemGroup.magnetium": "Example Mod Tab",
-  "block.magnetium.example_block": "Example Block",
-  "item.magnetium.example_item": "Example Item",
+  "item.magnetium.magnet_tier_1": "Magnet Tier 1",
+  "item.magnetium.magnet_tier_2": "Magnet Tier 2",
+  "item.magnetium.magnet_tier_3": "Magnet Tier 3",
+  "item.magnetium.magnetic_hammer": "Magnetic Hammer",
+  "item.magnetium.north_pole": "North Pole",
+  "item.magnetium.south_pole": "South Pole",
+  "item.magnetium.iron_stick": "Iron Stick",
 
-  "magnetium.configuration.title": "Magnetium Configs",
-  "magnetium.configuration.section.magnetium.common.toml": "Magnetium Configs",
-  "magnetium.configuration.section.magnetium.common.toml.title": "Magnetium Configs",
-  "magnetium.configuration.items": "Item List",
-  "magnetium.configuration.logDirtBlock": "Log Dirt Block",
-  "magnetium.configuration.magicNumberIntroduction": "Magic Number Text",
-  "magnetium.configuration.magicNumber": "Magic Number"
+  "creativetab.magnetium.magnetium_items_tab": "Magnetium"
 }

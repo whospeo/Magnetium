@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "D": "minecraft:diamond",
+    "M": "magnetium:magnet_tier_2"
+  },
+  "pattern": [
+    "DDD",
+    "DMD",
+    "DDD"
+  ],
+  "result": {
+    "id": "magnetium:magnet_tier_3"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": "magnetium:iron_stick",
+    "N": "magnetium:north_pole",
+    "S": "magnetium:south_pole"
+  },
+  "pattern": [
+    "NIS",
+    " I ",
+    " I "
+  ],
+  "result": {
+    "id": "magnetium:magnetic_hammer"
+  }
+}
