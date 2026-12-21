@@ -1,0 +1,13 @@
+{
+  "itemGroup.magnetium": "Example Mod Tab",
+  "block.magnetium.example_block": "Example Block",
+  "item.magnetium.example_item": "Example Item",
+
+  "magnetium.configuration.title": "Magnetium Configs",
+  "magnetium.configuration.section.magnetium.common.toml": "Magnetium Configs",
+  "magnetium.configuration.section.magnetium.common.toml.title": "Magnetium Configs",
+  "magnetium.configuration.items": "Item List",
+  "magnetium.configuration.logDirtBlock": "Log Dirt Block",
+  "magnetium.configuration.magicNumberIntroduction": "Magic Number Text",
+  "magnetium.configuration.magicNumber": "Magic Number"
+}
