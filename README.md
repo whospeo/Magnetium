@@ -31,7 +31,7 @@ If you want to support these projects and future ones, you can [buy me a Ko-fi](
 
 ## 📦 Installation
 
-1. Make sure you have the correct Mod Loader installed (**Fabric**).
+1. Make sure you have the correct Mod Loader installed (**Fabric/NeoForge**).
 2. Download the appropriate version of **Magnetium** for your Minecraft version.
 3. Place the downloaded `.jar` file into your `mods` folder.
 
