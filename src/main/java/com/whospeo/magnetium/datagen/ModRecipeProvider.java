@@ -6,6 +6,7 @@ import net.minecraft.data.PackOutput;
 import net.minecraft.data.recipes.RecipeCategory;
 import net.minecraft.data.recipes.RecipeOutput;
 import net.minecraft.data.recipes.RecipeProvider;
+import net.minecraft.world.item.Items;
 
 import java.util.concurrent.CompletableFuture;
 
@@ -38,7 +39,7 @@ public class ModRecipeProvider extends RecipeProvider {
                 .pattern("   ")
                 .define('N', ModItems.NORTH_POLE)
                 .define('S', ModItems.SOUTH_POLE)
-                .define('I', net.minecraft.world.item.Items.IRON_INGOT)
+                .define('I', Items.IRON_INGOT)
                 .unlockedBy(getHasName(ModItems.NORTH_POLE), has(ModItems.NORTH_POLE))
                 .unlockedBy(getHasName(ModItems.SOUTH_POLE), has(ModItems.SOUTH_POLE))
                 .save(output);
@@ -47,7 +48,7 @@ public class ModRecipeProvider extends RecipeProvider {
                 .pattern("GGG")
                 .pattern("GMG")
                 .pattern("GGG")
-                .define('G', net.minecraft.world.item.Items.GOLD_INGOT)
+                .define('G', Items.GOLD_INGOT)
                 .define('M', ModItems.MAGNET_TIER_1)
                 .unlockedBy(getHasName(ModItems.MAGNET_TIER_1), has(ModItems.MAGNET_TIER_1))
                 .save(output);
@@ -56,7 +57,7 @@ public class ModRecipeProvider extends RecipeProvider {
                 .pattern("DDD")
                 .pattern("DMD")
                 .pattern("DDD")
-                .define('D', net.minecraft.world.item.Items.DIAMOND)
+                .define('D', Items.DIAMOND)
                 .define('M', ModItems.MAGNET_TIER_2)
                 .unlockedBy(getHasName(ModItems.MAGNET_TIER_2), has(ModItems.MAGNET_TIER_2))
                 .save(output);
@@ -76,20 +77,20 @@ public class ModRecipeProvider extends RecipeProvider {
                 .pattern(" I ")
                 .pattern(" I ")
                 .pattern("   ")
-                .define('I', net.minecraft.world.item.Items.IRON_INGOT)
-                .unlockedBy(getHasName(net.minecraft.world.item.Items.IRON_INGOT), has(net.minecraft.world.item.Items.IRON_INGOT))
+                .define('I', Items.IRON_INGOT)
+                .unlockedBy(getHasName(Items.IRON_INGOT), has(Items.IRON_INGOT))
                 .save(output);
 
         shapeless(RecipeCategory.MISC, ModItems.NORTH_POLE)
-                .requires(net.minecraft.world.item.Items.RED_DYE)
-                .requires(net.minecraft.world.item.Items.IRON_INGOT)
-                .unlockedBy(getHasName(net.minecraft.world.item.Items.IRON_INGOT), has(net.minecraft.world.item.Items.IRON_INGOT))
+                .requires(Items.DYE.red())
+                .requires(Items.IRON_INGOT)
+                .unlockedBy(getHasName(Items.IRON_INGOT), has(Items.IRON_INGOT))
                 .save(output);
 
         shapeless(RecipeCategory.MISC, ModItems.SOUTH_POLE)
-                .requires(net.minecraft.world.item.Items.BLUE_DYE)
-                .requires(net.minecraft.world.item.Items.IRON_INGOT)
-                .unlockedBy(getHasName(net.minecraft.world.item.Items.IRON_INGOT), has(net.minecraft.world.item.Items.IRON_INGOT))
+                .requires(Items.DYE.blue())
+                .requires(Items.IRON_INGOT)
+                .unlockedBy(getHasName(Items.IRON_INGOT), has(Items.IRON_INGOT))
                 .save(output);
     }
 }
