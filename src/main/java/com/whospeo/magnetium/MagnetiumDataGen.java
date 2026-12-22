@@ -22,9 +22,8 @@ public class MagnetiumDataGen {
     @SubscribeEvent
     public static void gatherClientData(GatherDataEvent.Client event) {
         DataGenerator generator = event.getGenerator();
-        PackOutput packOutput = generator.getPackOutput();
-        var lookupProvider = event.getReloadableLookupProvider();
+        DataGenerator.PackGenerator pack = generator.getVanillaPack(true);
 
-        generator.addProvider(true, new ModModelProvider(packOutput));
+        pack.addProvider(ModModelProvider::new);
     }
 }

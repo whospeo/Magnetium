@@ -10,7 +10,7 @@ import net.minecraft.data.PackOutput;
 
 public class ModModelProvider extends ModelProvider {
     public ModModelProvider(PackOutput output) {
-        super(output, Magnetium.MODID);
+        super(output);
     }
 
     @Override

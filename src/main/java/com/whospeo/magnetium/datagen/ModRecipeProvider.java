@@ -2,12 +2,15 @@ package com.whospeo.magnetium.datagen;
 
 import com.whospeo.magnetium.item.ModItems;
 import net.minecraft.advancements.Advancement;
+import net.minecraft.core.Holder;
 import net.minecraft.core.registries.MultiRegistryBootstrap;
 import net.minecraft.data.recipes.RecipeCategory;
 import net.minecraft.data.recipes.RecipeProvider;
 import net.minecraft.data.worldgen.BootstrapContext;
+import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.crafting.Recipe;
+import net.minecraft.world.level.ItemLike;
 
 public class ModRecipeProvider extends RecipeProvider {
     public ModRecipeProvider(BootstrapContext<Recipe<?>> recipeContext, BootstrapContext<Advancement> advancementContext) {
@@ -27,8 +30,8 @@ public class ModRecipeProvider extends RecipeProvider {
                 .define('N', ModItems.NORTH_POLE)
                 .define('S', ModItems.SOUTH_POLE)
                 .define('I', Items.IRON_INGOT)
-                .unlockedBy(getHasName(ModItems.NORTH_POLE), has(ModItems.NORTH_POLE))
-                .unlockedBy(getHasName(ModItems.SOUTH_POLE), has(ModItems.SOUTH_POLE))
+                .unlockedBy(getHasName(ModItems.NORTH_POLE), has((Holder<Item>) ModItems.NORTH_POLE))
+                .unlockedBy(getHasName(ModItems.SOUTH_POLE), has((Holder<Item>) ModItems.SOUTH_POLE))
                 .save(output);
 
         shaped(RecipeCategory.MISC, ModItems.MAGNET_TIER_2)
@@ -37,7 +40,7 @@ public class ModRecipeProvider extends RecipeProvider {
                 .pattern("GGG")
                 .define('G', Items.GOLD_INGOT)
                 .define('M', ModItems.MAGNET_TIER_1)
-                .unlockedBy(getHasName(ModItems.MAGNET_TIER_1), has(ModItems.MAGNET_TIER_1))
+                .unlockedBy(getHasName(ModItems.MAGNET_TIER_1), has((Holder<Item>) ModItems.MAGNET_TIER_1))
                 .save(output);
 
         shaped(RecipeCategory.MISC, ModItems.MAGNET_TIER_3)
@@ -46,7 +49,7 @@ public class ModRecipeProvider extends RecipeProvider {
                 .pattern("DDD")
                 .define('D', Items.DIAMOND)
                 .define('M', ModItems.MAGNET_TIER_2)
-                .unlockedBy(getHasName(ModItems.MAGNET_TIER_2), has(ModItems.MAGNET_TIER_2))
+                .unlockedBy(getHasName(ModItems.MAGNET_TIER_2), has((Holder<Item>) ModItems.MAGNET_TIER_2))
                 .save(output);
 
         shaped(RecipeCategory.MISC, ModItems.MAGNETIC_HAMMER)
@@ -56,8 +59,8 @@ public class ModRecipeProvider extends RecipeProvider {
                 .define('N', ModItems.NORTH_POLE)
                 .define('S', ModItems.SOUTH_POLE)
                 .define('I', ModItems.IRON_STICK)
-                .unlockedBy(getHasName(ModItems.NORTH_POLE), has(ModItems.NORTH_POLE))
-                .unlockedBy(getHasName(ModItems.SOUTH_POLE), has(ModItems.SOUTH_POLE))
+                .unlockedBy(getHasName(ModItems.NORTH_POLE), has((Holder<Item>) ModItems.NORTH_POLE))
+                .unlockedBy(getHasName(ModItems.SOUTH_POLE), has((Holder<Item>) ModItems.SOUTH_POLE))
                 .save(output);
 
         shaped(RecipeCategory.MISC, ModItems.IRON_STICK)
