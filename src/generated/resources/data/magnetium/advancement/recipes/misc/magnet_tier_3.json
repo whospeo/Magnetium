@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "magnetium:magnet_tier_3"
+        "recipes": "magnetium:magnet_tier_3"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

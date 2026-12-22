@@ -23,7 +23,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "magnetium:magnetic_hammer"
+        "recipes": "magnetium:magnetic_hammer"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
